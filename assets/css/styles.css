@@ -5,7 +5,7 @@
   --text: #172033;
   --muted: #667085;
   --brand: #00407e;
-  --accent: #17a2a6;
+  --accent: #00407e;
   --line: #d8e0ea;
   --success: #137a43;
   --danger: #b42318;
@@ -128,17 +128,6 @@ button:active {
 .signature {
   display: inline-block;
   min-width: 500px;
-}
-
-.warning {
-  margin-top: 18px;
-  padding: 14px 16px;
-  border-left: 4px solid var(--accent);
-  border-radius: 8px;
-  background: #eefafa;
-  color: #315157;
-  font-size: 14px;
-  line-height: 1.5;
 }
 
 @media (max-width: 860px) {
